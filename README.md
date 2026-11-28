@@ -1,6 +1,6 @@
 <div align="center">
 
-![ZhouZong97 Matrix Terminal](./assets/matrix-terminal.svg)
+![ZhouZong97 Matrix Terminal](https://raw.githubusercontent.com/ZhouZong97/ZhouZong97/main/assets/matrix-terminal.svg)
 
 <br/>
 
