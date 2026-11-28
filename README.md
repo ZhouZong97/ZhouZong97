@@ -5,7 +5,7 @@
 **IT 基础设施 · 系统部署与自动化 · 网络运维**
 
 [![Website](https://img.shields.io/badge/Website-cqcet.vip-20434A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.cqcet.vip/)
-[![Email](https://img.shields.io/badge/Email-672110619%40qq.com-20434A?style=flat-square&logo=gmail&logoColor=white)](mailto:672110619@qq.com)
+[![Email](https://img.shields.io/badge/Email-ztz672110%40outlook.com-20434A?style=flat-square&logo=gmail&logoColor=white)](mailto:ztz672110@outlook.com)
 
 </div>
 
