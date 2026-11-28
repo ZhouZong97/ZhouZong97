@@ -1,30 +1,19 @@
-```yaml
-zhouzong@infra:~$ cat profile.yml
-name:      粥总 (ZhouZong97)
-location:  Shanghai, CN
-role:      企业 IT 运维 · 基础设施与监控 · 运维自动化
-since:     2018 (8+ Years in Enterprise IT)
-focus:
-  - 多办公点网络、机房与 AD 域控等企业基础设施
-  - 跨区域监控平台搭建与分支采集接入 (VictoriaMetrics / Prometheus / Grafana)
-  - 终端治理、MDM 与 PXE / iPXE 无人值守网络装机
-  - Docker Compose 内部平台运维与高频事务自动化工具
-mindset:   现场证据 → 链路与日志 → 生效配置 → 可复用 SOP / 工具
-site:      https://www.cqcet.vip
-contact:   ztz672110@outlook.com
-```
+<div align="center">
 
-<div align="left">
+![ZhouZong97 Matrix Terminal](./assets/matrix-terminal.svg)
 
-[![Website](https://img.shields.io/badge/Website-cqcet.vip-20434A?style=flat-square&logo=googlechrome&logoColor=white)](https://www.cqcet.vip/)
-[![Email](https://img.shields.io/badge/Email-ztz672110%40outlook.com-20434A?style=flat-square&logo=microsoftoutlook&logoColor=white)](mailto:ztz672110@outlook.com)
-[![Location](https://img.shields.io/badge/Location-Shanghai-20434A?style=flat-square)](https://github.com/ZhouZong97)
+<br/>
+
+[![Website](https://img.shields.io/badge/WEBSITE-cqcet.vip-06120B?style=flat-square&logo=googlechrome&logoColor=00FF41&labelColor=0D2618)](https://www.cqcet.vip/)
+[![Email](https://img.shields.io/badge/EMAIL-ztz672110%40outlook.com-06120B?style=flat-square&logo=microsoftoutlook&logoColor=00FF41&labelColor=0D2618)](mailto:ztz672110@outlook.com)
+[![Location](https://img.shields.io/badge/NODE-Shanghai%2C%20CN-06120B?style=flat-square&logoColor=00FF41&labelColor=0D2618)](https://github.com/ZhouZong97)
+[![Status](https://img.shields.io/badge/STATUS-ONLINE-06120B?style=flat-square&labelColor=0D2618&color=00A82D)](https://github.com/ZhouZong97)
 
 </div>
 
 ---
 
-### 关于我
+### `01 // ABOUT_ME`
 
 2018 年起从事**企业 IT 运维**，从一线终端支持、多办公点网络与机房建设，逐步延伸到跨区域监控、终端治理、内部 IT 平台与运维自动化。
 
@@ -32,37 +21,37 @@ contact:   ztz672110@outlook.com
 
 ---
 
-### 核心实践
+### `02 // CORE_SYSTEMS`
 
-| 方向 | 关注与实践内容 |
+| 模块 | 实践范围 |
 | :--- | :--- |
-| **基础设施与网络** | 多办公点网络与 IPSec/OpenVPN 互联、机房建设与 AD 域控迁移、PVE 虚拟化与 OpenWrt 网络诊断 |
-| **监控与可观测性** | 跨区域监控平台搭建与分支接入（`vmagent` / `remote_write`）、统一标签与 Grafana 看板治理 |
-| **终端治理与网络装机** | Windows / macOS 终端管理、MDM 与 802.1X 认证、PXE / iPXE 无人值守部署（`cloud-init` / `Autounattend` / `WinPE`） |
-| **内部平台与自动化** | Docker Compose 内部服务编排与容器排障、内部 IT 平台集成、OA 统计与现场巡检小工具 |
+| **`NET & INFRA`** | 多办公点网络与 IPSec / OpenVPN 互联、机房建设与 AD 域控迁移、PVE 虚拟化与 OpenWrt 网络诊断 |
+| **`MONITORING`** | 跨区域监控平台搭建与分支接入（`vmagent` / `remote_write`）、统一标签与 Grafana 看板治理 |
+| **`ENDPOINT & PXE`** | Windows / macOS 终端治理、MDM 与 802.1X 认证、PXE / iPXE 无人值守部署（`cloud-init` / `Autounattend` / `WinPE`） |
+| **`PLATFORM & OPS`** | Docker Compose 内部服务编排与容器排障、内部 IT 平台集成、OA 统计与现场巡检小工具 |
 
 ---
 
-### 技术栈
+### `03 // TECH_MATRIX`
 
-**基础设施 · 网络 · 监控**
+**`> INFRASTRUCTURE · NETWORK · OBSERVABILITY`**
 
-![Linux](https://img.shields.io/badge/Linux-20434A?style=flat-square&logo=linux&logoColor=white)
-![Windows Server](https://img.shields.io/badge/Windows%20Server-20434A?style=flat-square&logo=windows&logoColor=white)
-![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-20434A?style=flat-square&logo=proxmox&logoColor=white)
-![OpenWrt](https://img.shields.io/badge/OpenWrt-20434A?style=flat-square&logo=openwrt&logoColor=white)
-![PXE / iPXE](https://img.shields.io/badge/PXE%20%2F%20iPXE-20434A?style=flat-square)
-![Prometheus](https://img.shields.io/badge/Prometheus-20434A?style=flat-square&logo=prometheus&logoColor=white)
-![VictoriaMetrics](https://img.shields.io/badge/VictoriaMetrics-20434A?style=flat-square)
-![Grafana](https://img.shields.io/badge/Grafana-20434A?style=flat-square&logo=grafana&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-06120B?style=flat-square&logo=linux&logoColor=00FF41)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-06120B?style=flat-square&logo=windows&logoColor=00FF41)
+![Proxmox VE](https://img.shields.io/badge/Proxmox%20VE-06120B?style=flat-square&logo=proxmox&logoColor=00FF41)
+![OpenWrt](https://img.shields.io/badge/OpenWrt-06120B?style=flat-square&logo=openwrt&logoColor=00FF41)
+![PXE / iPXE](https://img.shields.io/badge/PXE%20%2F%20iPXE-06120B?style=flat-square&color=0D2618)
+![Prometheus](https://img.shields.io/badge/Prometheus-06120B?style=flat-square&logo=prometheus&logoColor=00FF41)
+![VictoriaMetrics](https://img.shields.io/badge/VictoriaMetrics-06120B?style=flat-square&color=0D2618)
+![Grafana](https://img.shields.io/badge/Grafana-06120B?style=flat-square&logo=grafana&logoColor=00FF41)
 
-**容器 · 平台 · 自动化**
+**`> CONTAINERS · PLATFORM · AUTOMATION`**
 
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-20434A?style=flat-square&logo=docker&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-20434A?style=flat-square&logo=caddy&logoColor=white)
-![Go](https://img.shields.io/badge/Go-20434A?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-20434A?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20434A?style=flat-square&logo=react&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-20434A?style=flat-square&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-20434A?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-20434A?style=flat-square&logo=sqlite&logoColor=white)
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-06120B?style=flat-square&logo=docker&logoColor=00FF41)
+![Caddy](https://img.shields.io/badge/Caddy-06120B?style=flat-square&logo=caddy&logoColor=00FF41)
+![Go](https://img.shields.io/badge/Go-06120B?style=flat-square&logo=go&logoColor=00FF41)
+![Python](https://img.shields.io/badge/Python-06120B?style=flat-square&logo=python&logoColor=00FF41)
+![React](https://img.shields.io/badge/React-06120B?style=flat-square&logo=react&logoColor=00FF41)
+![TypeScript](https://img.shields.io/badge/TypeScript-06120B?style=flat-square&logo=typescript&logoColor=00FF41)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-06120B?style=flat-square&logo=postgresql&logoColor=00FF41)
+![SQLite](https://img.shields.io/badge/SQLite-06120B?style=flat-square&logo=sqlite&logoColor=00FF41)

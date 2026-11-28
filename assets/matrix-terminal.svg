@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="340" viewBox="0 0 880 340" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="880" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#030805"/>
+      <stop offset="55%" stop-color="#06120b"/>
+      <stop offset="100%" stop-color="#020704"/>
+    </linearGradient>
+
+    <linearGradient id="rainFade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#00ff41" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#00ff41" stop-opacity="0.32"/>
+      <stop offset="85%" stop-color="#00ff41" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#c8ffd4" stop-opacity="0.95"/>
+    </linearGradient>
+
+    <linearGradient id="topBar" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#091a10"/>
+      <stop offset="50%" stop-color="#0c2416"/>
+      <stop offset="100%" stop-color="#091a10"/>
+    </linearGradient>
+
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#00ff41" fill-opacity="0.035"/>
+    </pattern>
+
+    <filter id="glow" x="-15%" y="-15%" width="130%" height="130%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="termClip">
+      <rect x="1" y="1" width="878" height="338" rx="10"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+    }
+    .cn {
+      font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    }
+    .rain {
+      font-family: 'JetBrains Mono', Consolas, monospace;
+      font-size: 13px;
+      fill: url(#rainFade);
+      letter-spacing: 1px;
+    }
+    .r1 { animation: fall 7.5s linear infinite; }
+    .r2 { animation: fall 9.2s linear infinite; animation-delay: -3.1s; }
+    .r3 { animation: fall 6.4s linear infinite; animation-delay: -1.8s; }
+    .r4 { animation: fall 10.5s linear infinite; animation-delay: -5.4s; }
+    .r5 { animation: fall 8.1s linear infinite; animation-delay: -2.2s; }
+    .r6 { animation: fall 7.0s linear infinite; animation-delay: -4.7s; }
+    .r7 { animation: fall 9.8s linear infinite; animation-delay: -6.3s; }
+    .r8 { animation: fall 6.8s linear infinite; animation-delay: -0.9s; }
+    .r9 { animation: fall 8.7s linear infinite; animation-delay: -3.9s; }
+    .r10 { animation: fall 11.0s linear infinite; animation-delay: -7.1s; }
+
+    @keyframes fall {
+      0%   { transform: translateY(-220px); opacity: 0.15; }
+      15%  { opacity: 0.45; }
+      85%  { opacity: 0.45; }
+      100% { transform: translateY(360px); opacity: 0.1; }
+    }
+
+    .blink {
+      animation: blinkAnim 1.05s steps(1, end) infinite;
+    }
+    @keyframes blinkAnim {
+      0%, 50% { opacity: 1; }
+      51%, 100% { opacity: 0; }
+    }
+
+    .pulse {
+      animation: pulseAnim 2.4s ease-in-out infinite;
+    }
+    @keyframes pulseAnim {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+  </style>
+
+  <!-- Main Frame -->
+  <g clip-path="url(#termClip)">
+    <rect x="0" y="0" width="880" height="340" rx="10" fill="url(#bgGrad)"/>
+
+    <!-- Animated Matrix Digital Rain (Background Layer) -->
+    <g opacity="0.34">
+      <g class="r1"><text x="26" y="0" class="rain" writing-mode="tb">01101010FF9A01PXE101</text></g>
+      <g class="r2"><text x="98" y="0" class="rain" writing-mode="tb">10A40C8021X0110SYN01</text></g>
+      <g class="r3"><text x="184" y="0" class="rain" writing-mode="tb">0011ETH0FF01VMAGENT1</text></g>
+      <g class="r4"><text x="292" y="0" class="rain" writing-mode="tb">11001IPXE01ACK011001</text></g>
+      <g class="r5"><text x="412" y="0" class="rain" writing-mode="tb">010110MDM00110FF1010</text></g>
+      <g class="r6"><text x="530" y="0" class="rain" writing-mode="tb">1010DNS0110VLAN01101</text></g>
+      <g class="r7"><text x="638" y="0" class="rain" writing-mode="tb">01100PVE101DOCKER010</text></g>
+      <g class="r8"><text x="724" y="0" class="rain" writing-mode="tb">1101SSH011001GRAFANA</text></g>
+      <g class="r9"><text x="794" y="0" class="rain" writing-mode="tb">0101OPENWRT011001011</text></g>
+      <g class="r10"><text x="846" y="0" class="rain" writing-mode="tb">10110100110101FF0101</text></g>
+    </g>
+
+    <!-- Soft dark readability veil over the content zone -->
+    <rect x="20" y="50" width="840" height="270" rx="6" fill="#040c07" fill-opacity="0.78" stroke="#00ff41" stroke-opacity="0.18" stroke-width="1"/>
+
+    <!-- CRT Scanline Texture -->
+    <rect x="0" y="0" width="880" height="340" fill="url(#scanlines)"/>
+
+    <!-- Terminal Title Bar -->
+    <rect x="0" y="0" width="880" height="36" fill="url(#topBar)"/>
+    <line x1="0" y1="36" x2="880" y2="36" stroke="#00ff41" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Terminal Dots (Matrix Green Triad) -->
+    <circle cx="22" cy="18" r="5" fill="#00ff41" fill-opacity="0.85"/>
+    <circle cx="40" cy="18" r="5" fill="#00b831" fill-opacity="0.65"/>
+    <circle cx="58" cy="18" r="5" fill="#006e1d" fill-opacity="0.65"/>
+
+    <text x="440" y="22" text-anchor="middle" class="mono" font-size="12.5" fill="#6eff95" letter-spacing="1">zhouzong@infra:~ — /bin/bash — MATRIX_OPS_CONSOLE</text>
+
+    <!-- Online Status Indicator -->
+    <circle cx="792" cy="18" r="4" fill="#00ff41" class="pulse" filter="url(#glow)"/>
+    <text x="804" y="22" class="mono" font-size="11.5" fill="#00ff41" font-weight="700">ONLINE</text>
+
+    <!-- Prompt Line 1 -->
+    <text x="40" y="82" class="mono" font-size="13.5" fill="#00ff41" filter="url(#glow)">zhouzong@infra:~$</text>
+    <text x="192" y="82" class="mono" font-size="13.5" fill="#d4ffe0">./whoami.sh --mode=matrix</text>
+
+    <!-- Hero Title -->
+    <text x="40" y="122" class="cn" font-size="25" font-weight="700" fill="#00ff41" filter="url(#glow)" letter-spacing="1.5">&gt; 粥总 // ZHOUZONG97</text>
+    <text x="382" y="120" class="mono" font-size="12" fill="#4cd964" opacity="0.85">[ ENTERPRISE IT OPS · SHANGHAI · SINCE 2018 ]</text>
+
+    <!-- Divider -->
+    <line x1="40" y1="138" x2="840" y2="138" stroke="#00ff41" stroke-opacity="0.3" stroke-dasharray="4 4"/>
+
+    <!-- Structured Telemetry Output -->
+    <text x="40" y="166" class="mono" font-size="13.5" fill="#00ff41" font-weight="700">ROLE     :</text>
+    <text x="136" y="166" class="cn" font-size="13.5" fill="#d7ffe2">企业 IT 运维 · 基础设施与监控 · 内部平台与运维自动化</text>
+
+    <text x="40" y="194" class="mono" font-size="13.5" fill="#00ff41" font-weight="700">INFRA    :</text>
+    <text x="136" y="194" class="cn" font-size="13.5" fill="#b4f5c6">多办公点网络 / IPSec · 机房与 AD 域控迁移 · PVE · OpenWrt</text>
+
+    <text x="40" y="222" class="mono" font-size="13.5" fill="#00ff41" font-weight="700">OBSERVE  :</text>
+    <text x="136" y="222" class="cn" font-size="13.5" fill="#b4f5c6">跨区域监控搭建与分支接入 (VictoriaMetrics · Prometheus · Grafana)</text>
+
+    <text x="40" y="250" class="mono" font-size="13.5" fill="#00ff41" font-weight="700">DEPLOY   :</text>
+    <text x="136" y="250" class="cn" font-size="13.5" fill="#b4f5c6">MDM &amp; 802.1X 终端治理 · PXE / iPXE 无人值守装机 · Docker Compose</text>
+
+    <text x="40" y="278" class="mono" font-size="13.5" fill="#00ff41" font-weight="700">MINDSET  :</text>
+    <text x="136" y="278" class="cn" font-size="13.5" fill="#7aff9b">现场证据 → 链路与日志 → 生效配置 → 可交接 SOP / 自动化工具</text>
+
+    <!-- Bottom Interactive Prompt -->
+    <text x="40" y="308" class="mono" font-size="13" fill="#00ff41">zhouzong@infra:~$</text>
+    <text x="188" y="308" class="mono" font-size="13" fill="#7dff9d">tail -f /var/log/ops.log</text>
+    <rect x="386" y="296" width="8.5" height="15" fill="#00ff41" class="blink" filter="url(#glow)"/>
+
+    <!-- Right-aligned Endpoint Tag -->
+    <text x="840" y="308" text-anchor="end" class="mono" font-size="11.5" fill="#39c95f">cqcet.vip  |  ztz672110@outlook.com</text>
+  </g>
+
+  <!-- Outer Neon Border -->
+  <rect x="1" y="1" width="878" height="338" rx="10" stroke="#00ff41" stroke-opacity="0.55" stroke-width="1.5"/>
+</svg>
